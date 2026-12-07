@@ -1,7 +1,9 @@
-<p align="center"> <picture> <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:0F172A,100:1D4ED8&height=190&section=header&text=TAPIO%20RAHKONEN&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=IT%20%7C%20AI%20%7C%20Digital%20Transformation%20%7C%20Business%20Development&descSize=17&descAlignY=65" alt="Tapio Rahkonen"> </picture> </p>
+<p align="center">
+  <img src="assets/profile-header-v2.png" width="100%" alt="Tapio Rahkonen — Product Ownership, AI and SaaS, Digital Business, IT, Leadership">
+</p>
 
 <h3 align="center"> Connecting business, people and technology. </h3>
-<p align="center"> <a href="https://www.linkedin.com/in/tapio-rahkonen/"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"> </a> <a href="https://rahkonentapio.myportfolio.com/work"> <img src="https://img.shields.io/badge/UI%2FUX_Portfolio-245A92?style=for-the-badge&logo=adobe&logoColor=white" alt="UI/UX Portfolio"> </a> <a href="https://github.com/TapioRah?tab=repositories"> <img src="https://img.shields.io/badge/GitHub_Projects-24292E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Projects"> </a> </p>
+<p align="center"> <a href="https://www.linkedin.com/in/tapio-rahkonen/"> <img src="assets/profile-badge-01.png" height="28" alt="LinkedIn"> </a> <a href="https://rahkonentapio.myportfolio.com/work"> <img src="assets/profile-badge-02.png" height="28" alt="UI/UX Portfolio"> </a> <a href="https://github.com/TapioRah?tab=repositories"> <img src="assets/profile-badge-03.png" height="28" alt="GitHub Projects"> </a> </p>
 
 <hr>
 
@@ -17,18 +19,29 @@
 
 <hr>
 <h2>Featured Projects</h2>
-<h3>📊 Tapio SaaS – Customer Experience &amp; Revenue Intelligence</h3>
-<p>A functional SaaS portfolio project combining customer feedback management, customer analytics, recurring revenue reporting and authenticated cloud workspaces.</p>
+<h3>🚀 Tapio SaaS – AI-Powered Customer Intelligence Platform</h3>
+<p><strong>Product Ownership · SaaS · Generative AI · Customer Experience · Revenue Intelligence</strong></p>
+<p>An independent, AI-assisted end-to-end SaaS portfolio project combining customer feedback management, CRM, NPS/CSAT analytics, revenue intelligence and generative AI.</p>
 <p align="center">
-  <img src="assets/tapio-saas-dashboard.png" width="100%" alt="Tapio SaaS customer experience dashboard with synthetic demo data">
+  <a href="https://customer-iq.rahkonentapio.workers.dev/"><img src="assets/customer-iq-v2-dashboard.png" width="100%" alt="Customer IQ Midnight Blue dashboard with synthetic demo data"></a>
 </p>
-<p><strong>Key capabilities:</strong> CRM, NPS and CSAT, MRR and ARR, revenue retention, customer churn, evidence-based priorities, tenant isolation and automated subscription history.</p>
-<p><strong>Technologies:</strong> HTML · CSS · JavaScript · Supabase Auth · PostgreSQL · REST API · Row Level Security · Cloudflare Workers</p>
+<p><strong>Key capabilities:</strong></p>
+<ul>
+  <li>AI-powered customer feedback analysis and evidence-linked recommendations</li>
+  <li>AI Action Agent with human-in-the-loop approval and editable backlog</li>
+  <li>CRM, NPS/CSAT, MRR/ARR, revenue retention and customer churn analytics</li>
+  <li>Cloud authentication and organizational workspaces</li>
+  <li>Automated API testing and GitHub-based continuous deployment</li>
+</ul>
+<p><strong>Product management deliverables:</strong> Product Vision · Product Strategy · Roadmap · Backlog · User Stories · Acceptance Criteria · WSJF · MoSCoW · Product KPIs · AI Evaluation · UX Design · Architecture · Security</p>
+<p><strong>Technologies:</strong> HTML · CSS · JavaScript · Supabase Auth · PostgreSQL · REST API · Row-Level Security · Cloudflare Workers · Workers AI · GitHub</p>
 <p>
-  <a href="https://github.com/TapioRah/customer-iq"><img src="https://img.shields.io/badge/VIEW_PROJECT-24292E?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View project"></a>
-  <a href="https://customer-iq.rahkonentapio.workers.dev/"><img src="https://img.shields.io/badge/LIVE_DEMO-2456A6?style=for-the-badge" alt="Live demo"></a>
+  <a href="https://customer-iq.rahkonentapio.workers.dev/"><img src="assets/profile-badge-04.png" height="28" alt="Live demo"></a>
+  <a href="https://github.com/TapioRah/customer-iq"><img src="assets/profile-badge-05.png" height="28" alt="Source code"></a>
+  <a href="https://github.com/TapioRah/customer-iq/tree/main/docs/product-owner"><img src="assets/profile-badge-06.png" height="28" alt="Product Owner documentation"></a>
 </p>
-<p><em>Portfolio demonstration using synthetic data, not a production service.</em></p>
+<p><strong>Version 2.0 · Deployed and manually tested · No login required for the public AI demo</strong></p>
+<p><em>Independent portfolio prototype using synthetic data, not a commercial production service. AI is intentionally limited to the public demo; authenticated cloud records are not sent to AI. The dashboard image is from a local interface demonstration.</em></p>
 <h3>🏠 Smart Home Management Platform</h3>
 <p>A bilingual, interactive academic smart home prototype combining user-centered design, iterative prototyping, responsive web development and cloud deployment.</p>
 <p align="center">
@@ -37,13 +50,13 @@
 <p><strong>Key capabilities:</strong> Room-specific heating and lighting, EV charging, schedule configuration, simulated safety controls and Finnish/English localization.</p>
 <p><strong>Technologies:</strong> HTML · CSS · JavaScript · Figma · Cloudflare Workers</p>
 <p>
-  <a href="https://github.com/TapioRah/smart-home-platform"><img src="https://img.shields.io/badge/VIEW_PROJECT-24292E?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View project"></a>
-  <a href="https://alykoti.rahkonentapio.workers.dev/"><img src="https://img.shields.io/badge/LIVE_DEMO-2456A6?style=for-the-badge" alt="Live demo"></a>
+  <a href="https://github.com/TapioRah/smart-home-platform"><img src="assets/profile-badge-07.png" height="28" alt="View project"></a>
+  <a href="https://alykoti.rahkonentapio.workers.dev/"><img src="assets/profile-badge-04.png" height="28" alt="Live demo"></a>
 </p>
 <p><em>Interactive simulation — no real devices or emergency services are connected.</em></p>
 <h3>🎨 UI/UX Design Portfolio</h3>
 <p>A dedicated portfolio showcasing visual design, user interfaces and user experience projects.</p>
-<p><a href="https://rahkonentapio.myportfolio.com/work"><img src="https://img.shields.io/badge/View_UI%2FUX_Portfolio-245A92?style=for-the-badge" alt="View UI/UX Portfolio"></a></p>
+<p><a href="https://rahkonentapio.myportfolio.com/work"><img src="assets/profile-badge-08.png" height="28" alt="View UI/UX Portfolio"></a></p>
 
 <hr>
 
@@ -56,29 +69,29 @@
 <h2>Technology &amp; Tools</h2>
 
 <h3>Product Management &amp; Business</h3>
-<p> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&amp;logo=jira&amp;logoColor=white"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&amp;logo=jira&amp;logoColor=white"><img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&amp;logo=jira&amp;logoColor=white" alt="Jira"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&amp;logo=confluence&amp;logoColor=white"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&amp;logo=confluence&amp;logoColor=white"><img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&amp;logo=confluence&amp;logoColor=white" alt="Confluence"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&amp;logo=hubspot&amp;logoColor=white"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&amp;logo=hubspot&amp;logoColor=white"><img src="https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&amp;logo=hubspot&amp;logoColor=white" alt="HubSpot"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Matomo-3152A0?style=for-the-badge&amp;logo=matomo&amp;logoColor=white"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Matomo-3152A0?style=for-the-badge&amp;logo=matomo&amp;logoColor=white"><img src="https://img.shields.io/badge/Matomo-3152A0?style=for-the-badge&amp;logo=matomo&amp;logoColor=white" alt="Matomo"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge"><img src="https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge" alt="Microsoft Office"></picture> </p>
+<p> <img src="assets/profile-badge-09.png" height="28" alt="Jira"> <img src="assets/profile-badge-10.png" height="28" alt="Confluence"> <img src="assets/profile-badge-11.png" height="28" alt="HubSpot"> <img src="assets/profile-badge-12.png" height="28" alt="Matomo"> <img src="assets/profile-badge-13.png" height="28" alt="Microsoft Office"> </p>
 
 <h3>Cloud, AI &amp; Digital Technologies</h3>
-<p> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge"><img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge"><img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge" alt="Microsoft Azure"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=white"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=white"><img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=white" alt="Cloudflare"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black"><img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black" alt="Linux"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/AI--Assisted_Development-6C47FF?style=for-the-badge"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/AI--Assisted_Development-6C47FF?style=for-the-badge"><img src="https://img.shields.io/badge/AI--Assisted_Development-6C47FF?style=for-the-badge" alt="AI-Assisted Development"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></picture> </p>
+<p> <img src="assets/profile-badge-14.png" height="28" alt="AWS"> <img src="assets/profile-badge-15.png" height="28" alt="Microsoft Azure"> <img src="assets/profile-badge-16.png" height="28" alt="Cloudflare"> <img src="assets/profile-badge-17.png" height="28" alt="Linux"> <img src="assets/profile-badge-18.png" height="28" alt="AI-Assisted Development"> <img src="assets/profile-badge-19.png" height="28" alt="GitHub"> </p>
 
 <h3>Programming &amp; Web Development Foundations</h3>
-<p> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge"><img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge" alt="C#"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white"><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" alt="C++"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/SQL-336791?style=for-the-badge"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/SQL-336791?style=for-the-badge"><img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge"><img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge" alt="CSS"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&amp;logo=bootstrap&amp;logoColor=white"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&amp;logo=bootstrap&amp;logoColor=white"><img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&amp;logo=bootstrap&amp;logoColor=white" alt="Bootstrap"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&amp;logo=jquery&amp;logoColor=white"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&amp;logo=jquery&amp;logoColor=white"><img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&amp;logo=jquery&amp;logoColor=white" alt="jQuery"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white"><img src="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt="ASP.NET"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/WPF-512BD4?style=for-the-badge"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/WPF-512BD4?style=for-the-badge"><img src="https://img.shields.io/badge/WPF-512BD4?style=for-the-badge" alt="WPF"></picture> </p>
+<p> <img src="assets/profile-badge-20.png" height="28" alt="Python"> <img src="assets/profile-badge-21.png" height="28" alt="C#"> <img src="assets/profile-badge-22.png" height="28" alt="C++"> <img src="assets/profile-badge-23.png" height="28" alt="SQL"> <img src="assets/profile-badge-24.png" height="28" alt="HTML5"> <img src="assets/profile-badge-25.png" height="28" alt="CSS"> <img src="assets/profile-badge-26.png" height="28" alt="JavaScript"> <img src="assets/profile-badge-27.png" height="28" alt="Bootstrap"> <img src="assets/profile-badge-28.png" height="28" alt="jQuery"> <img src="assets/profile-badge-29.png" height="28" alt="ASP.NET"> <img src="assets/profile-badge-30.png" height="28" alt="WPF"> </p>
 
 <h3>UX/UI &amp; Creative Tools</h3>
-<p> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Figma-333333?style=for-the-badge&amp;logo=figma&amp;logoColor=white"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Figma-333333?style=for-the-badge&amp;logo=figma&amp;logoColor=white"><img src="https://img.shields.io/badge/Figma-333333?style=for-the-badge&amp;logo=figma&amp;logoColor=white" alt="Figma"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Adobe_XD-470137?style=for-the-badge&amp;logo=adobexd&amp;logoColor=white"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Adobe_XD-470137?style=for-the-badge&amp;logo=adobexd&amp;logoColor=white"><img src="https://img.shields.io/badge/Adobe_XD-470137?style=for-the-badge&amp;logo=adobexd&amp;logoColor=white" alt="Adobe XD"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Photoshop-001E36?style=for-the-badge"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Photoshop-001E36?style=for-the-badge"><img src="https://img.shields.io/badge/Photoshop-001E36?style=for-the-badge" alt="Photoshop"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Illustrator-330000?style=for-the-badge"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Illustrator-330000?style=for-the-badge"><img src="https://img.shields.io/badge/Illustrator-330000?style=for-the-badge" alt="Illustrator"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Adobe_Portfolio-D9272E?style=for-the-badge"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Adobe_Portfolio-D9272E?style=for-the-badge"><img src="https://img.shields.io/badge/Adobe_Portfolio-D9272E?style=for-the-badge" alt="Adobe Portfolio"></picture> </p>
+<p> <img src="assets/profile-badge-31.png" height="28" alt="Figma"> <img src="assets/profile-badge-32.png" height="28" alt="Adobe XD"> <img src="assets/profile-badge-33.png" height="28" alt="Photoshop"> <img src="assets/profile-badge-34.png" height="28" alt="Illustrator"> <img src="assets/profile-badge-35.png" height="28" alt="Adobe Portfolio"> </p>
 
 <hr>
 <h2>Selected Certifications &amp; Professional Development</h2>
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <p><img src="https://img.shields.io/badge/HubSpot_Academy-FF7A59?style=for-the-badge&amp;logo=hubspot&amp;logoColor=white" height="24" alt="HubSpot Academy"></p>
+      <p><img src="assets/profile-badge-36.png" height="24" alt="HubSpot Academy"></p>
       <p><strong>Revenue Operations<br>Certified</strong></p>
       <p>Issued December 2026<br>Valid until January 2029</p>
       <p>SaaS · Revenue Operations</p>
     </td>
     <td width="50%" align="center" valign="top">
-      <p><img src="https://img.shields.io/badge/AWS_Academy-232F3E?style=for-the-badge" height="24" alt="AWS Academy"></p>
+      <p><img src="assets/profile-badge-37.png" height="24" alt="AWS Academy"></p>
       <p><strong>Cloud Foundations<br>AWS Academy Graduate</strong></p>
       <p>November 2025<br>Cloud Foundations training</p>
       <p>Cloud Computing · AWS</p>
@@ -86,13 +99,13 @@
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <p><img src="https://img.shields.io/badge/Google-4285F4?style=for-the-badge&amp;logo=google&amp;logoColor=white" height="24" alt="Google"></p>
+      <p><img src="assets/profile-badge-38.png" height="24" alt="Google"></p>
       <p><strong>Google UX Design<br>7-Course Programme</strong></p>
       <p>Google / Coursera<br>March 2023</p>
       <p>UX · User Research · Usability</p>
     </td>
     <td width="50%" align="center" valign="top">
-      <p><img src="https://img.shields.io/badge/Figma-333333?style=for-the-badge&amp;logo=figma&amp;logoColor=white" height="24" alt="Figma"></p>
+      <p><img src="assets/profile-badge-31.png" height="24" alt="Figma"></p>
       <p><strong>Figma Essentials<br>Training</strong></p>
       <p>Bring Your Own Laptop<br>January 2023</p>
       <p>UI/UX · Prototyping</p>
@@ -100,13 +113,13 @@
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <p><img src="https://img.shields.io/badge/Web_Development-245A92?style=for-the-badge&amp;logo=html5&amp;logoColor=white" height="24" alt="Web Development"></p>
+      <p><img src="assets/profile-badge-39.png" height="24" alt="Web Development"></p>
       <p><strong>Responsive Web Design<br>Essentials Training</strong></p>
       <p>Bring Your Own Laptop<br>January 2023</p>
       <p>HTML · CSS · Bootstrap · JavaScript</p>
     </td>
     <td width="50%" align="center" valign="top">
-      <p><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" height="24" alt="LinkedIn"></p>
+      <p><img src="assets/profile-badge-01.png" height="24" alt="LinkedIn"></p>
       <p><strong>Full credential<br>collection</strong></p>
       <p>10 listed credentials<br>Certifications &amp; training</p>
       <p><a href="https://www.linkedin.com/in/tapio-rahkonen/details/certifications/">View all 10 credentials</a></p>
@@ -118,6 +131,6 @@
 
 <h2>Connect With Me</h2>
 
-<p align="center"> <a href="https://www.linkedin.com/in/tapio-rahkonen/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a> <a href="https://rahkonentapio.myportfolio.com/work"><img src="https://img.shields.io/badge/Design_Portfolio-245A92?style=for-the-badge" alt="Design Portfolio"></a> </p>
+<p align="center"> <a href="https://www.linkedin.com/in/tapio-rahkonen/"><img src="assets/profile-badge-01.png" height="28" alt="LinkedIn"></a> <a href="https://rahkonentapio.myportfolio.com/work"><img src="assets/profile-badge-40.png" height="28" alt="Design Portfolio"></a> </p>
 
-<p align="center"> <picture><source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,100:1D4ED8&amp;height=100&amp;section=footer"><source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,100:1D4ED8&amp;height=100&amp;section=footer"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,100:1D4ED8&amp;height=100&amp;section=footer" alt="Decorative footer" width="100%"></picture> </p>
+<p align="center"><img src="assets/profile-footer-v2.png" width="100%" alt=""></p>
